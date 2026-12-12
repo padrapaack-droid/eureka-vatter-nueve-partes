@@ -1,0 +1,17 @@
+progress u=11 ray=1000000 total=2056360 cpu=3.9s
+progress u=11 ray=2000000 total=3056360 cpu=6.1s
+progress u=11 ray=3000000 total=4056360 cpu=8.3s
+progress u=11 ray=4000000 total=5056360 cpu=10.5s
+progress u=11 ray=5000000 total=6056360 cpu=12.9s
+progress u=11 ray=6000000 total=7056360 cpu=15.4s
+progress u=11 ray=7000000 total=8056360 cpu=17.7s
+progress u=11 ray=8000000 total=9056360 cpu=20.3s
+progress u=11 ray=9000000 total=10056360 cpu=24.4s
+progress u=11 ray=10000000 total=11056360 cpu=27.0s
+progress u=11 ray=11000000 total=12056360 cpu=29.6s
+progress u=11 ray=12000000 total=13056360 cpu=32.6s
+progress u=11 ray=13000000 total=14056360 cpu=37.2s
+progress u=11 ray=14000000 total=15056360 cpu=41.9s
+real 43.87
+user 43.81
+sys 0.00

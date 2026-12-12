@@ -1,0 +1,160 @@
+{
+  "box_rows": [
+    {
+      "r": 4,
+      "exterior_ones": 0,
+      "ell": 3,
+      "h2": 68,
+      "h3": 40,
+      "h4": 8,
+      "normalized_2or3": 13.5
+    },
+    {
+      "r": 4,
+      "exterior_ones": 1,
+      "ell": 4,
+      "h2": 108,
+      "h3": 72,
+      "h4": 16,
+      "normalized_2or3": 11.25
+    },
+    {
+      "r": 4,
+      "exterior_ones": 2,
+      "ell": 5,
+      "h2": 168,
+      "h3": 128,
+      "h4": 32,
+      "normalized_2or3": 9.25
+    },
+    {
+      "r": 5,
+      "exterior_ones": 0,
+      "ell": 4,
+      "h2": 208,
+      "h3": 212,
+      "h4": 96,
+      "normalized_2or3": 26.25,
+      "normalized_4": 6.0,
+      "by_min": [
+        {
+          "selected": "9/2",
+          "omitted": "3/2"
+        },
+        {
+          "selected": "5",
+          "omitted": "1"
+        },
+        {
+          "selected": "5",
+          "omitted": "1"
+        },
+        {
+          "selected": "5",
+          "omitted": "1"
+        },
+        {
+          "selected": "9/2",
+          "omitted": "3/2"
+        }
+      ]
+    },
+    {
+      "r": 5,
+      "exterior_ones": 1,
+      "ell": 5,
+      "h2": 308,
+      "h3": 352,
+      "h4": 176,
+      "normalized_2or3": 20.625,
+      "normalized_4": 5.5,
+      "by_min": [
+        {
+          "selected": "9/2",
+          "omitted": "1"
+        },
+        {
+          "selected": "9/2",
+          "omitted": "1"
+        },
+        {
+          "selected": "9/2",
+          "omitted": "1"
+        },
+        {
+          "selected": "9/2",
+          "omitted": "1"
+        },
+        {
+          "selected": "4",
+          "omitted": "3/2"
+        }
+      ]
+    },
+    {
+      "r": 5,
+      "exterior_ones": 2,
+      "ell": 6,
+      "h2": 448,
+      "h3": 576,
+      "h4": 320,
+      "normalized_2or3": 16.0,
+      "normalized_4": 5.0,
+      "by_min": [
+        {
+          "selected": "4",
+          "omitted": "1"
+        },
+        {
+          "selected": "4",
+          "omitted": "1"
+        },
+        {
+          "selected": "4",
+          "omitted": "1"
+        },
+        {
+          "selected": "4",
+          "omitted": "1"
+        },
+        {
+          "selected": "4",
+          "omitted": "1"
+        }
+      ]
+    }
+  ],
+  "u13": {
+    "residual": "405/4",
+    "four_highs_margin": "1/2",
+    "five_highs_y_less_s_margin": "1/2",
+    "five_highs_far_margin": "19/2",
+    "five_highs_near_cases": [
+      {
+        "a": "3/2",
+        "ideal": "441/4",
+        "error_bound": 6,
+        "margin": "3"
+      },
+      {
+        "a": "1",
+        "ideal": "121",
+        "error_bound": 10,
+        "margin": "39/4"
+      },
+      {
+        "a": "1/2",
+        "ideal": "529/4",
+        "error_bound": 14,
+        "margin": "17"
+      },
+      {
+        "a": "0",
+        "ideal": "144",
+        "error_bound": 19,
+        "margin": "95/4"
+      }
+    ]
+  },
+  "quadrature_bound": "each coefficient <= 1/4 for arbitrary knot offsets, so four-coefficient difference <= 1"
+}

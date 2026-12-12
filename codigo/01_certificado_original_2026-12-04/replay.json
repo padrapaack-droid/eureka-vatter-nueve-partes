@@ -1,0 +1,124 @@
+{
+  "node": "v24.22.3",
+  "rows": [
+    {
+      "u": 2,
+      "lowDeficit": 168057,
+      "affineRays": 497120,
+      "tiedMinimum": 22519,
+      "differences": 2751952,
+      "slopeChecks": 122,
+      "denseChecks": 170,
+      "total": 687696
+    },
+    {
+      "u": 3,
+      "lowDeficit": 222573,
+      "affineRays": 875225,
+      "tiedMinimum": 35528,
+      "differences": 4535272,
+      "slopeChecks": 214,
+      "denseChecks": 278,
+      "total": 1133326
+    },
+    {
+      "u": 4,
+      "lowDeficit": 285430,
+      "affineRays": 1424124,
+      "tiedMinimum": 52785,
+      "differences": 7052472,
+      "slopeChecks": 348,
+      "denseChecks": 431,
+      "total": 1762339
+    },
+    {
+      "u": 5,
+      "lowDeficit": 357454,
+      "affineRays": 2186023,
+      "tiedMinimum": 74888,
+      "differences": 10478160,
+      "slopeChecks": 534,
+      "denseChecks": 641,
+      "total": 2618365
+    },
+    {
+      "u": 6,
+      "lowDeficit": 439661,
+      "affineRays": 3207424,
+      "tiedMinimum": 102439,
+      "differences": 15004904,
+      "slopeChecks": 784,
+      "denseChecks": 918,
+      "total": 3749524
+    },
+    {
+      "u": 7,
+      "lowDeficit": 533393,
+      "affineRays": 4539177,
+      "tiedMinimum": 136036,
+      "differences": 20843956,
+      "slopeChecks": 1109,
+      "denseChecks": 1274,
+      "total": 5208606
+    },
+    {
+      "u": 8,
+      "lowDeficit": 640170,
+      "affineRays": 6236420,
+      "tiedMinimum": 176281,
+      "differences": 28224472,
+      "slopeChecks": 1523,
+      "denseChecks": 1724,
+      "total": 7052871
+    },
+    {
+      "u": 9,
+      "lowDeficit": 761850,
+      "affineRays": 8358647,
+      "tiedMinimum": 223772,
+      "differences": 37394368,
+      "slopeChecks": 2041,
+      "denseChecks": 2282,
+      "total": 9344269
+    },
+    {
+      "u": 10,
+      "lowDeficit": 900100,
+      "affineRays": 10969989,
+      "tiedMinimum": 279111,
+      "differences": 48619388,
+      "slopeChecks": 2679,
+      "denseChecks": 2968,
+      "total": 12149200
+    },
+    {
+      "u": 11,
+      "lowDeficit": 1056360,
+      "affineRays": 14139518,
+      "tiedMinimum": 342896,
+      "differences": 62184088,
+      "slopeChecks": 3453,
+      "denseChecks": 3795,
+      "total": 15538774
+    },
+    {
+      "u": 12,
+      "lowDeficit": 1232130,
+      "affineRays": 17940672,
+      "tiedMinimum": 415729,
+      "differences": 78390784,
+      "slopeChecks": 4381,
+      "denseChecks": 4784,
+      "total": 19588531
+    }
+  ],
+  "totals": {
+    "lowDeficit": 6597178,
+    "affineRays": 70374339,
+    "tiedMinimum": 1861984,
+    "differences": 315479816,
+    "slopeChecks": 17188,
+    "denseChecks": 19265,
+    "total": 78833501
+  }
+}

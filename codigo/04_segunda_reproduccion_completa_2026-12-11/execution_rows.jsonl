@@ -1,0 +1,11 @@
+{"u": 2, "lowDeficit": 168057, "affineRays": 497120, "tiedMinimum": 22519, "total": 687696, "pairsOfSigns": 2982720, "minSlope": -100, "maxSlope": 180, "elapsedCPU": 0.83}
+{"u": 3, "lowDeficit": 222573, "affineRays": 875225, "tiedMinimum": 35528, "total": 1133326, "pairsOfSigns": 5251350, "minSlope": -132, "maxSlope": 260, "elapsedCPU": 1.56}
+{"u": 4, "lowDeficit": 285430, "affineRays": 1424124, "tiedMinimum": 52785, "total": 1762339, "pairsOfSigns": 8544744, "minSlope": -164, "maxSlope": 340, "elapsedCPU": 2.67}
+{"u": 5, "lowDeficit": 357454, "affineRays": 2186023, "tiedMinimum": 74888, "total": 2618365, "pairsOfSigns": 13116138, "minSlope": -196, "maxSlope": 420, "elapsedCPU": 4.16}
+{"u": 6, "lowDeficit": 439661, "affineRays": 3207424, "tiedMinimum": 102439, "total": 3749524, "pairsOfSigns": 19244544, "minSlope": -228, "maxSlope": 500, "elapsedCPU": 6.44}
+{"u": 7, "lowDeficit": 533393, "affineRays": 4539177, "tiedMinimum": 136036, "total": 5208606, "pairsOfSigns": 27235062, "minSlope": -260, "maxSlope": 580, "elapsedCPU": 9.36}
+{"u": 8, "lowDeficit": 640170, "affineRays": 6236420, "tiedMinimum": 176281, "total": 7052871, "pairsOfSigns": 37418520, "minSlope": -292, "maxSlope": 660, "elapsedCPU": 14.02}
+{"u": 9, "lowDeficit": 761850, "affineRays": 8358647, "tiedMinimum": 223772, "total": 9344269, "pairsOfSigns": 50151882, "minSlope": -324, "maxSlope": 740, "elapsedCPU": 19.67}
+{"u": 10, "lowDeficit": 900100, "affineRays": 10969989, "tiedMinimum": 279111, "total": 12149200, "pairsOfSigns": 65819934, "minSlope": -356, "maxSlope": 820, "elapsedCPU": 26.97}
+{"u": 11, "lowDeficit": 1056360, "affineRays": 14139518, "tiedMinimum": 342896, "total": 15538774, "pairsOfSigns": 84837108, "minSlope": -388, "maxSlope": 900, "elapsedCPU": 43.82}
+{"u": 12, "lowDeficit": 1232130, "affineRays": 17940672, "tiedMinimum": 415729, "total": 19588531, "pairsOfSigns": 107644032, "minSlope": -420, "maxSlope": 980, "elapsedCPU": 56.11}

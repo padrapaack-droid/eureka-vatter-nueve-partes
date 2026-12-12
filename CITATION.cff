@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use or check this work, please cite it as below. It is a candidate, AI-produced, computer-assisted proof that has not yet been reviewed by a human."
+title: "Unimodality of generalized-subword ranks for the alternating compositions (a,1,b,1,c,1,d,1,e): a computer-assisted candidate proof"
+version: 0.1.0
+date-released: 2026-12-11
+authors:
+  - family-names: "Álvarez Castro"
+    given-names: "Pedro Adriano"
+    orcid: "https://orcid.org/0009-0004-8131-4307"
+abstract: "Candidate proof, produced by AI systems (ChatGPT for research and adversarial review, Kimi for review, Claude for coordination and independent checks) under the direction of the author, that the rank sequence of the principal ideal of (a,1,b,1,c,1,d,1,e), a,b,c,d,e >= 2, in the generalized subword order is unimodal. This is a special case of Vatter's Conjecture 2.6. It includes an analytic part for u >= 13, SMT checks of linear coverage and termination conditions, a written affinity lemma and a finite certificate of 70,374,339 rays computed twice. No human review yet."
+keywords:
+  - "generalized subword order"
+  - "integer compositions"
+  - "rank-unimodality"
+  - "Vatter conjecture"
+  - "computer-assisted proof"
+  - "AI-generated mathematics"
+license:
+  - MIT
+  - CC-BY-4.0
+references:
+  - type: article
+    title: "An assortment of problems in permutation patterns: unimodality, equivalence, derangements, and sorting"
+    authors:
+      - family-names: Vatter
+        given-names: Vincent
+    identifiers:
+      - type: other
+        value: "arXiv:2602.16355"
+  - type: article
+    title: "Rank-unimodality of one-descent composition ideals"
+    authors:
+      - family-names: Zhang
+        given-names: Yibo
+      - family-names: Zhang
+        given-names: Zhanhe
+    identifiers:
+      - type: other
+        value: "arXiv:2611.28619"
+  - type: article
+    title: "The Möbius function of a composition poset"
+    authors:
+      - family-names: Sagan
+        given-names: Bruce E.
+      - family-names: Vatter
+        given-names: Vincent
+    journal: "Journal of Algebraic Combinatorics"
+    year: 2006
+    doi: "10.1007/s10801-006-0017-4"

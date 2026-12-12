@@ -1,0 +1,3 @@
+Cajas Counter({'curvaturas_3': 189928, 'curvaturas_2': 159984, 'curvaturas_4': 102272, 'curvaturas_1': 61859, 'sin_minima': 21696, 'curvaturas_0': 8720, 'huéspedes_marcados': 249})
+Centros: w=(1,), caja q, centro real 1, impreso 1/2
+Discretización Counter({'coeficientes': 19176, 'nudos': 804}) 21 35/2 7

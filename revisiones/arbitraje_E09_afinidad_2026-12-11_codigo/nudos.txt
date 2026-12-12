@@ -1,0 +1,4 @@
+1405 anclas de frontera
+Counter({'total': 985079, 'c<=1': 384003, 'c=2': 371684, 'c>=3': 229392, 'cruce c=2': 125224, 'c=2 con p<2': 15184, 'cruce c=2 con p<2': 10874})
+{'bajo': 0, 'alto': 2}
+OK

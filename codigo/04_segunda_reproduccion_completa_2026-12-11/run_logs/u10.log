@@ -1,0 +1,13 @@
+progress u=10 ray=1000000 total=1900100 cpu=3.5s
+progress u=10 ray=2000000 total=2900100 cpu=5.5s
+progress u=10 ray=3000000 total=3900100 cpu=7.5s
+progress u=10 ray=4000000 total=4900100 cpu=9.6s
+progress u=10 ray=5000000 total=5900100 cpu=11.8s
+progress u=10 ray=6000000 total=6900100 cpu=14.2s
+progress u=10 ray=7000000 total=7900100 cpu=16.5s
+progress u=10 ray=8000000 total=8900100 cpu=19.0s
+progress u=10 ray=9000000 total=9900100 cpu=21.4s
+progress u=10 ray=10000000 total=10900100 cpu=23.9s
+real 26.99
+user 26.96
+sys 0.00

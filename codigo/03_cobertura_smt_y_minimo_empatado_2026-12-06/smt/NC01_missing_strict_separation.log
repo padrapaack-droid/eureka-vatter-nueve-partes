@@ -1,0 +1,21 @@
+sat
+(
+  (define-fun Bp () Int
+    1)
+  (define-fun G () Int
+    (- (+ B C) A))
+  (define-fun A () Int
+    3)
+  (define-fun C () Int
+    3)
+  (define-fun Cp () Int
+    1)
+  (define-fun Ap () Int
+    1)
+  (define-fun B () Int
+    3)
+  (define-fun u () Int
+    2)
+  (define-fun S () Int
+    (+ (* 2 u) 4))
+)

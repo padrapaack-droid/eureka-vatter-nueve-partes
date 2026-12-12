@@ -1,0 +1,15 @@
+Counter({'aristas': 2728896, 'huespedes_marcados': 275872, 'clases_brazos': 7456, 'contrastes_perfil_completo': 5920}) 17568 888 148
+Mínimo h>=1 (Fraction(9, 1), 13, 1)
+Grados críticos (Fraction(25, 1), 13, 14, 4, 3)
+Mayor pérdida real 70
+Mínimo inyección 6 términos nulos 24
+Mínimo previo 672
+{'u': 13, 'r': 4, 'ell': 3, 'h': 5, 'k': 29, 'E': 44, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(44, 1), 'DeltaQ_min_real': 44, 'clases': 38, 'previas': 38, 'D_min_previa': 866}
+{'u': 13, 'r': 4, 'ell': 3, 'h': 6, 'k': 29, 'E': 52, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(52, 1), 'DeltaQ_min_real': 52, 'clases': 38, 'previas': 20, 'D_min_previa': 834}
+{'u': 13, 'r': 4, 'ell': 3, 'h': 7, 'k': 29, 'E': 60, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(60, 1), 'DeltaQ_min_real': 60, 'clases': 38, 'previas': 2, 'D_min_previa': 778}
+{'u': 13, 'r': 4, 'ell': 4, 'h': 5, 'k': 29, 'E': 80, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(80, 1), 'DeltaQ_min_real': 80, 'clases': 76, 'previas': 64, 'D_min_previa': 1752}
+{'u': 13, 'r': 4, 'ell': 4, 'h': 6, 'k': 29, 'E': 96, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(96, 1), 'DeltaQ_min_real': 96, 'clases': 76, 'previas': 16, 'D_min_previa': 1672}
+{'u': 13, 'r': 4, 'ell': 4, 'h': 7, 'k': 29, 'E': 112, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(112, 1), 'DeltaQ_min_real': 112, 'clases': 76, 'previas': 0, 'D_min_previa': None}
+{'u': 13, 'r': 4, 'ell': 5, 'h': 5, 'k': 29, 'E': 144, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(144, 1), 'DeltaQ_min_real': 144, 'clases': 38, 'previas': 20, 'D_min_previa': 3504}
+{'u': 13, 'r': 4, 'ell': 5, 'h': 6, 'k': 29, 'E': 176, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(176, 1), 'DeltaQ_min_real': 176, 'clases': 38, 'previas': 2, 'D_min_previa': 3312}
+{'u': 13, 'r': 4, 'ell': 5, 'h': 7, 'k': 29, 'E': 208, 'cota_perdida': 0, 'correccion': 0, 'perdida_max_real': 0, 'holgura_perdida': 0, 'margen_DeltaQ': Fraction(208, 1), 'DeltaQ_min_real': 208, 'clases': 38, 'previas': 0, 'D_min_previa': None}

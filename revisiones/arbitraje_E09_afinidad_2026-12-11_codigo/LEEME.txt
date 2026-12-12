@@ -1,0 +1,51 @@
+EUREKA09 · 11-12-2026 · Arbitraje de afinidad v6 y dos mínimos
+Autor E09 · Uso interno · Sin entradas externas para ejecutar.
+
+Fuentes matemáticas de la prueba
+PDF v6 de 10-12
+SHA256 del PDF original, antes de omitir referencias privadas, 5ec9b00ceded36328822a7a62445c4e6b1b6f60143874f78f98694ac57ac4be0
+Dos mínimos
+Orden §3 E09
+Se entregan implementaciones propias y datos derivados. No se distribuyen originales.
+
+Reproducción en una carpeta nueva tras extraer el ZIP
+Entorno usado GNU g++ 14.2.0, C++17, Python 3.12 y SymPy 1.14.0.
+Ejecutar sh repetir.sh con aserciones activas. No usar -DNDEBUG ni python -O.
+Con otros compiladores o versiones, diferencias de impresión simbólica pueden alterar
+el hash de un TXT. Los CSV se generan en orden determinista, sin aleatoriedad.
+
+Método
+contraste.cpp construye el autómata que lee valores positivos de la subpalabra.
+Su estado es el primer final posible. Una transición i a j admite el intervalo
+(max W entre i y j, Wj]. Se añade por diferencias y suma acumulada. Las clases
+de palabras son disjuntas porque el autómata es determinista. Se trunca en max J
+ya que ninguna letra tiene peso negativo. Los coeficientes caben en int64, pues
+el número de elecciones parciales se acota por 16*181^5 y aun 100 veces esta
+cifra cabe. -ftrapv fue una segunda ejecución de control y dio los mismos CSV.
+Cinco huéspedes se contrastan con conjuntos explícitos de subpalabras y se exige
+detectar el caso no afín fuera de hipótesis. El primer fallo detiene el contraste.
+Una primera ejecución de desarrollo se interrumpió por una guarda propia de
+capacidad 160 que no admitía el máximo 164 del diseño. Se amplió a 180, sin
+modificar muestras, oráculo ni fórmula. Solo se cuentan las salidas completas.
+
+rayos.csv guarda una fila por rayo, sin identificar inversiones. a..e son las
+cinco altas con cuatro unos intercalados. El mínimo es u. Se generan todos los
+incrementos de 1 a 10 con el menor 1 y se filtra G-S>=6. Se completan capas
+G-S=6..9, D en {u+1,u+2,floor((S+w)/2)}, C=max(D,S+w-D)+{0,1,7,21},
+B=C+{0,1,13}, A=B+C+D-S-w. Se recorren las permutaciones distintas. Se
+eliminan traslaciones duplicadas por u, posición y vector de diferencias a D.
+pos empieza en 1. paridad=N mod 2. empate indica igualdad entre grandes.
+D0..D3 son las diferencias en J al inicio, s0..s3 las pendientes medidas de 0 a 1.
+Se contrastan todos los enteros t=1..50 con la fórmula, base t=0 no contada.
+
+pares.csv guarda una fila por ancla inicial, sin identificar traslaciones ni
+inversiones. S=2u+4, w=k-2S de 4 a 9. C=S+w+{0,1,2,8}, B=C+{0,1,2,11},
+A=B+C-S-w. Todas las permutaciones distintas con los dos mínimos. Se prueban
+t=0..50 sumando 2t a las tres grandes. eps es la corrección en t=0. Las
+traslaciones pueden coincidir entre anclas. No son ensayos independientes.
+No se guardan perfiles intermedios. Se regeneran al ejecutar el programa.
+resumen.py comprueba claves y resume. algebra.py suma por máscaras con u simbólico,
+contrasta H y M y los 13 órdenes débiles. nudos.py trata en bloque los monomios
+por extremos para un ancla de frontera por u y orden débil espacial presente.
+'cruce' indica solapamiento con J al inicio, no un cambio al avanzar.
+El censo condicionado no constituye verificación de cobertura ni del certificado.

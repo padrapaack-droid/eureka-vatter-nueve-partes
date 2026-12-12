@@ -1,0 +1,135 @@
+{
+  "z3": "4.13.3.0",
+  "queries": [
+    {
+      "name": "T01_progress",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T02_terminal",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T03_termination_measure_nonnegative",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T04_three_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T05_three_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T06_two_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T07_two_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T08_cut_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T09_cut_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T10_cut_lands",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T11_small_rep_bound",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T12_large_rep_bound",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "T13_low_tie_included",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U01_progress",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U02_terminal",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U03_measure_nonnegative",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U04_four_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U05_four_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U06_three_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U07_three_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U08_cut_valid",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U09_cut_decreases",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U10_cut_lands",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U11_rep_bound",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "U12_high_k_J_in_peak",
+      "result": "unsat",
+      "negative_control": false
+    },
+    {
+      "name": "NC01_missing_strict_separation",
+      "result": "sat",
+      "negative_control": true
+    }
+  ]
+}

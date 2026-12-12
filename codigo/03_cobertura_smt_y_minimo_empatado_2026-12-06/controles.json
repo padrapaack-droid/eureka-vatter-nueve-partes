@@ -1,0 +1,84 @@
+{
+  "burnside_independent": [
+    {
+      "u": 2,
+      "small": 3085,
+      "large": 19434,
+      "total": 22519
+    },
+    {
+      "u": 3,
+      "small": 3776,
+      "large": 31752,
+      "total": 35528
+    },
+    {
+      "u": 4,
+      "small": 4503,
+      "large": 48282,
+      "total": 52785
+    },
+    {
+      "u": 5,
+      "small": 5264,
+      "large": 69624,
+      "total": 74888
+    },
+    {
+      "u": 6,
+      "small": 6061,
+      "large": 96378,
+      "total": 102439
+    },
+    {
+      "u": 7,
+      "small": 6892,
+      "large": 129144,
+      "total": 136036
+    },
+    {
+      "u": 8,
+      "small": 7759,
+      "large": 168522,
+      "total": 176281
+    },
+    {
+      "u": 9,
+      "small": 8660,
+      "large": 215112,
+      "total": 223772
+    },
+    {
+      "u": 10,
+      "small": 9597,
+      "large": 269514,
+      "total": 279111
+    },
+    {
+      "u": 11,
+      "small": 10568,
+      "large": 332328,
+      "total": 342896
+    },
+    {
+      "u": 12,
+      "small": 11575,
+      "large": 404154,
+      "total": 415729
+    }
+  ],
+  "sum": 1861984,
+  "u2_unique_orbits": 22519,
+  "u2_by_branch_min_multiplicity": {
+    "0_2": 2612,
+    "0_3": 442,
+    "0_4": 30,
+    "0_5": 1,
+    "1_2": 19434
+  },
+  "floor_variant_removed": 342,
+  "floor_variant_count": 22177,
+  "literal_controls": 40,
+  "reversal_controls": 40,
+  "profile_negative_control": "pass"
+}

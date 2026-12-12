@@ -1,0 +1,13 @@
+progress u=9 ray=1000000 total=1761850 cpu=3.0s
+progress u=9 ray=2000000 total=2761850 cpu=4.9s
+progress u=9 ray=3000000 total=3761850 cpu=7.0s
+progress u=9 ray=4000000 total=4761850 cpu=9.1s
+progress u=9 ray=5000000 total=5761850 cpu=11.4s
+progress u=9 ray=6000000 total=6761850 cpu=13.7s
+progress u=9 ray=7000000 total=7761850 cpu=16.0s
+progress u=9 ray=8000000 total=8761850 cpu=18.4s
+progress u=10 ray=1000000 total=1900100 cpu=3.6s
+progress u=10 ray=2000000 total=2900100 cpu=6.3s
+progress u=10 ray=3000000 total=3900100 cpu=9.3s
+progress u=10 ray=4000000 total=4900100 cpu=12.0s
+progress u=10 ray=5000000 total=5900100 cpu=14.4s

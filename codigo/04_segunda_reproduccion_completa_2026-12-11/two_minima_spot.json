@@ -1,0 +1,13 @@
+{
+  "exact_equalities": 1440,
+  "mismatches": 0,
+  "sample_fails": [],
+  "u_values": [
+    2,
+    3,
+    6,
+    12,
+    15
+  ],
+  "boundary_correction_tested": false
+}

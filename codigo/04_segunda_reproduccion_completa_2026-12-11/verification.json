@@ -1,0 +1,13 @@
+{
+  "rows": 11,
+  "all_rows_match": true,
+  "undecided_rays": 0,
+  "sign_inversions": 0,
+  "totals": {
+    "lowDeficit": 6597178,
+    "affineRays": 70374339,
+    "tiedMinimum": 1861984,
+    "total": 78833501,
+    "pairsOfSigns": 422246034
+  }
+}

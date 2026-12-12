@@ -1,0 +1,2 @@
+# Preserve the exact bytes of the files listed in the SHA-256 manifests.
+* -text

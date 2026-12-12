@@ -1,0 +1,14 @@
+max=2; representative_multisets=1; analytic_multisets=0; dominant_multisets=0; tested_orbits=1; all_orbits=1; analytic_orbits=0; dominant_orbits=0; affine=0; three=0; two=0; recut=0; max_rep=2
+max=3; representative_multisets=6; analytic_multisets=0; dominant_multisets=0; tested_orbits=20; all_orbits=20; analytic_orbits=0; dominant_orbits=0; affine=0; three=0; two=0; recut=0; max_rep=3
+max=4; representative_multisets=21; analytic_multisets=0; dominant_multisets=0; tested_orbits=135; all_orbits=135; analytic_orbits=0; dominant_orbits=0; affine=0; three=0; two=0; recut=0; max_rep=4
+max=5; representative_multisets=56; analytic_multisets=0; dominant_multisets=0; tested_orbits=544; all_orbits=544; analytic_orbits=0; dominant_orbits=0; affine=0; three=0; two=0; recut=0; max_rep=5
+max=6; representative_multisets=126; analytic_multisets=0; dominant_multisets=0; tested_orbits=1625; all_orbits=1625; analytic_orbits=0; dominant_orbits=0; affine=0; three=0; two=0; recut=0; max_rep=6
+max=7; representative_multisets=252; analytic_multisets=0; dominant_multisets=0; tested_orbits=3996; all_orbits=3996; analytic_orbits=0; dominant_orbits=0; affine=3; three=0; two=0; recut=0; max_rep=7
+max=8; representative_multisets=462; analytic_multisets=0; dominant_multisets=0; tested_orbits=8575; all_orbits=8575; analytic_orbits=0; dominant_orbits=0; affine=58; three=0; two=0; recut=0; max_rep=8
+max=9; representative_multisets=792; analytic_multisets=0; dominant_multisets=0; tested_orbits=16640; all_orbits=16640; analytic_orbits=0; dominant_orbits=0; affine=377; three=0; two=0; recut=0; max_rep=9
+max=10; representative_multisets=1287; analytic_multisets=0; dominant_multisets=0; tested_orbits=29889; all_orbits=29889; analytic_orbits=0; dominant_orbits=0; affine=1492; three=0; two=32; recut=0; max_rep=10
+max=11; representative_multisets=2002; analytic_multisets=0; dominant_multisets=0; tested_orbits=50500; all_orbits=50500; analytic_orbits=0; dominant_orbits=0; affine=4332; three=0; two=196; recut=0; max_rep=11
+max=12; representative_multisets=3003; analytic_multisets=0; dominant_multisets=0; tested_orbits=81191; all_orbits=81191; analytic_orbits=0; dominant_orbits=0; affine=10263; three=0; two=582; recut=0; max_rep=12
+max=13; representative_multisets=4366; analytic_multisets=1; dominant_multisets=1; tested_orbits=125276; all_orbits=125280; analytic_orbits=1; dominant_orbits=3; affine=21081; three=0; two=1280; recut=0; max_rep=13
+max=14; representative_multisets=6179; analytic_multisets=6; dominant_multisets=3; tested_orbits=186709; all_orbits=186745; analytic_orbits=20; dominant_orbits=16; affine=39072; three=0; two=2390; recut=316; max_rep=14
+max=15; representative_multisets=8540; analytic_multisets=21; dominant_multisets=7; tested_orbits=270094; all_orbits=270284; analytic_orbits=135; dominant_orbits=55; affine=67059; three=0; two=3992; recut=1624; max_rep=15
